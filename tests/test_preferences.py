@@ -46,7 +46,9 @@ class Preferences(unittest.TestCase):
                 combo.current(combo.current())
                 combo.selection_range(0, "end")
                 combo.event_generate("<<ComboboxSelected>>")
-                app.update()
+                # event_generate runs the selection binding synchronously. Flush only
+                # redraws, as Cocoa may retain events from previously destroyed roots.
+                app.update_idletasks()
                 self.assertEqual(combo.get(), model)
                 self.assertIs(app.editor, editor)
                 self.assertFalse(combo.selection_present())
