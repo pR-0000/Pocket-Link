@@ -1,0 +1,3 @@
+* text=auto eol=lf
+/tools/PocketTools/Sources/*.c -text
+*.bin binary

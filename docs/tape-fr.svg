@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="545" viewBox="0 0 1050 545" stroke-linecap="round" stroke-linejoin="round"><title>Pocket Link / Cassette</title><rect width="1050" height="545" fill="white"/>
+<rect x="65" y="72" width="920" height="397" rx="6" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="88" y="119" transform="rotate(0 88 119)" font-family="Helvetica,Arial,sans-serif" font-size="25" fill="black" font-weight="bold" text-anchor="start">Cassette</text>
+<rect x="229" y="93" width="163" height="34" rx="2" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="240" y="116" transform="rotate(0 240 116)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="normal" text-anchor="start">PC-E500</text>
+<polyline points="368,108 374,114 380,108" fill="none" stroke="black" stroke-width="2"/>
+<text x="961" y="116" transform="rotate(0 961 116)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="normal" text-anchor="end">PCM WAV    /    Windows</text>
+<rect x="87" y="146" width="876" height="49" rx="2" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="105" y="178" transform="rotate(0 105 178)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">J4    /    4   TAPE</text>
+<rect x="660" y="162" width="16" height="16" rx="1" fill="white" stroke="black" stroke-width="1.7"/>
+<polyline points="663,170 667,174 675,164" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="684" y="176" transform="rotate(0 684 176)" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="black" font-weight="normal" text-anchor="start">Amplifier après enregistrement</text>
+<rect x="88" y="217" width="208" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="192.0" y="240" transform="rotate(0 192.0 240)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Programme &gt; WAV...</text>
+<rect x="306" y="217" width="165" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="388.5" y="240" transform="rotate(0 388.5 240)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Ouvrir un WAV...</text>
+<rect x="481" y="217" width="101" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="531.5" y="240" transform="rotate(0 531.5 240)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Décoder</text>
+<rect x="592" y="217" width="105" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="644.5" y="240" transform="rotate(0 644.5 240)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Amplifier</text>
+<rect x="789" y="226" width="16" height="16" rx="1" fill="white" stroke="black" stroke-width="1.7"/>
+<polyline points="792,234 796,238 804,228" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="813" y="240" transform="rotate(0 813 240)" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="black" font-weight="normal" text-anchor="start">Décodage auto</text>
+<rect x="88" y="276" width="876" height="111" rx="1" fill="white" stroke="black" stroke-width="1.2"/>
+<text x="108" y="309" transform="rotate(0 108 309)" font-family="Courier" font-size="17" fill="black" font-weight="normal" text-anchor="start">hello-boost.wav    /    HELLO</text>
+<text x="108" y="348" transform="rotate(0 108 348)" font-family="Courier" font-size="17" fill="black" font-weight="normal" text-anchor="start">10 PRINT &quot;POCKET LINK OK&quot;</text>
+<text x="108" y="370" transform="rotate(0 108 370)" font-family="Courier" font-size="17" fill="black" font-weight="normal" text-anchor="start">20 END</text>
+<rect x="88" y="410" width="142" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="159.0" y="433" transform="rotate(0 159.0 433)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Lire le WAV</text>
+<rect x="244" y="410" width="209" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="348.5" y="433" transform="rotate(0 348.5 433)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Enregistrer le son...</text>
+<text x="580" y="432" transform="rotate(0 580 432)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">14.0 s     +18.2 dB</text>
+<rect x="818" y="410" width="146" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="891.0" y="433" transform="rotate(0 891.0 433)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Extraire...</text>
+<polyline points="315,33 315,66 303,93" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="315,33 315,66 303,93" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="303" cy="93" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="315" cy="33" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="315" y="41" transform="rotate(0 315 41)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">1</text>
+<polyline points="1017,118 991,118 962,170 930,170" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1017,118 991,118 962,170 930,170" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="930" cy="170" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1017" cy="118" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1017" y="126" transform="rotate(0 1017 126)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">2</text>
+<polyline points="32,189 55,189 89,218 110,218" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="32,189 55,189 89,218 110,218" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="110" cy="218" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="32" cy="189" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="32" y="197" transform="rotate(0 32 197)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">3</text>
+<polyline points="32,279 62,279 104,264 360,264 387,251" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="32,279 62,279 104,264 360,264 387,251" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="387" cy="251" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="32" cy="279" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="32" y="287" transform="rotate(0 32 287)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">4</text>
+<polyline points="647,33 647,68 630,87 630,187 645,217" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="647,33 647,68 630,87 630,187 645,217" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="645" cy="217" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="647" cy="33" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="647" y="41" transform="rotate(0 647 41)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">5</text>
+<polyline points="1017,261 989,261 955,235 928,235" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1017,261 989,261 955,235 928,235" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="928" cy="235" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1017" cy="261" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1017" y="269" transform="rotate(0 1017 269)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">6</text>
+<polyline points="147,509 147,473 162,445" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="147,509 147,473 162,445" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="162" cy="445" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="147" cy="509" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="147" y="517" transform="rotate(0 147 517)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">7</text>
+<polyline points="380,509 380,478 355,444" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="380,509 380,478 355,444" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="355" cy="444" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="380" cy="509" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="380" y="517" transform="rotate(0 380 517)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">8</text>
+<polyline points="888,509 888,477 914,444" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="888,509 888,477 914,444" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="914" cy="444" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="888" cy="509" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="888" y="517" transform="rotate(0 888 517)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">9</text>
+</svg>

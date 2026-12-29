@@ -1,0 +1,26 @@
+name: Tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y xvfb xauth libportaudio2
+      - run: python -m pip install -r requirements.txt
+      - if: runner.os != 'Windows'
+        run: python -c "import sounddevice, threading; from pocket import cassette; cassette.build_native(threading.Event()); assert cassette.valid_tools()"
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a python -X utf8 -m unittest discover -s tests -v
+      - if: runner.os != 'Linux'
+        run: python -X utf8 -m unittest discover -s tests -v

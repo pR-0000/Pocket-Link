@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+pocket-link.json*
+pocket-link.ini*
+*.pyc
+.ruff_cache/
+/tools/PocketTools/*.exe
+/tools/PocketTools/native-*/
+.DS_Store
+

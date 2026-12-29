@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="808" viewBox="0 0 1190 808" stroke-linecap="round" stroke-linejoin="round"><title>Pocket Link / Transfert série</title><rect width="1190" height="808" fill="white"/>
+<rect x="86" y="78" width="1018" height="650" rx="8" fill="white" stroke="black" stroke-width="2.7"/>
+<polyline points="287,78 287,728" fill="none" stroke="black" stroke-width="2"/>
+<text x="186" y="134" transform="rotate(0 186 134)" font-family="Helvetica,Arial,sans-serif" font-size="25" fill="black" font-weight="bold" text-anchor="middle">Pocket Link</text>
+<text x="110" y="182" transform="rotate(0 110 182)" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="black" font-weight="bold" text-anchor="start">CONNECTEUR</text>
+<text x="112" y="229" transform="rotate(0 112 229)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">1</text>
+<text x="138" y="225" transform="rotate(0 138 225)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">SHARP 11</text>
+<text x="138" y="246" transform="rotate(0 138 246)" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="black" font-weight="normal" text-anchor="start">PC-G / E200 · E220</text>
+<rect x="87" y="265" width="199" height="62" rx="0" fill="white" stroke="black" stroke-width="1.7"/>
+<rect x="87" y="265" width="7" height="62" rx="0" fill="black" stroke="black" stroke-width="1"/>
+<text x="112" y="295" transform="rotate(0 112 295)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">2</text>
+<text x="138" y="291" transform="rotate(0 138 291)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">SHARP 15</text>
+<text x="138" y="312" transform="rotate(0 138 312)" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="black" font-weight="normal" text-anchor="start">PC-E500 · E550 · E650</text>
+<text x="112" y="361" transform="rotate(0 112 361)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">3</text>
+<text x="138" y="357" transform="rotate(0 138 357)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">CASIO 30</text>
+<text x="138" y="378" transform="rotate(0 138 378)" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="black" font-weight="normal" text-anchor="start">BASIC / 30 pin</text>
+<text x="112" y="427" transform="rotate(0 112 427)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">3</text>
+<text x="138" y="423" transform="rotate(0 138 423)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">CASIO 2.5</text>
+<text x="138" y="444" transform="rotate(0 138 444)" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="black" font-weight="normal" text-anchor="start">BASIC / Jack 2.5</text>
+<text x="112" y="493" transform="rotate(0 112 493)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">4</text>
+<text x="138" y="489" transform="rotate(0 138 489)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">TAPE</text>
+<text x="138" y="510" transform="rotate(0 138 510)" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="black" font-weight="normal" text-anchor="start">CTIA / Jack 3.5</text>
+<text x="111" y="623" transform="rotate(0 111 623)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="start">REV. B</text>
+<rect x="110" y="650" width="54" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="137.0" y="673" transform="rotate(0 137.0 673)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">FR</text>
+<rect x="174" y="650" width="54" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="201.0" y="673" transform="rotate(0 201.0 673)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">EN</text>
+<text x="310" y="131" transform="rotate(0 310 131)" font-family="Helvetica,Arial,sans-serif" font-size="25" fill="black" font-weight="bold" text-anchor="start">Sharp</text>
+<rect x="405" y="104" width="161" height="34" rx="2" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="416" y="127" transform="rotate(0 416 127)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="normal" text-anchor="start">PC-E500</text>
+<polyline points="542,119 548,125 554,119" fill="none" stroke="black" stroke-width="2"/>
+<text x="607" y="127" transform="rotate(0 607 127)" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="black" font-weight="bold" text-anchor="middle">USB</text>
+<rect x="643" y="104" width="253" height="34" rx="2" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="654" y="127" transform="rotate(0 654 127)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="normal" text-anchor="start">COM3   /   FTDI</text>
+<polyline points="872,119 878,125 884,119" fill="none" stroke="black" stroke-width="2"/>
+<rect x="905" y="104" width="44" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<path d="M936 118 A10 10 0 1 0 935 127 M936 110 V118 H927" stroke="black" stroke-width="2.4" fill="none"/>
+<rect x="960" y="104" width="121" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="1020.5" y="127" transform="rotate(0 1020.5 127)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Connecter</text>
+<rect x="310" y="159" width="772" height="103" rx="3" fill="white" stroke="black" stroke-width="1.6"/>
+<text x="326" y="193" transform="rotate(0 326 193)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">J2    /    2   SHARP 15</text>
+<text x="834" y="193" transform="rotate(0 834 193)" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="black" font-weight="bold" text-anchor="middle">9600 bps   ·   8N1   ·   RTS/CTS</text>
+<rect x="959" y="170" width="107" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1012.5" y="193" transform="rotate(0 1012.5 193)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Réglages</text>
+<text x="326" y="233" transform="rotate(0 326 233)" font-family="Courier" font-size="17" fill="black" font-weight="normal" text-anchor="start">BASIC RUN    OPEN &quot;COM:9600,N,8,1,A,L,&amp;H1A,N,N&quot;    /    CLOSE</text>
+<text x="352" y="304" transform="rotate(0 352 304)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="middle">BASIC</text>
+<text x="461" y="304" transform="rotate(0 461 304)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="normal" text-anchor="middle">Son KO</text>
+<text x="600" y="304" transform="rotate(0 600 304)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="normal" text-anchor="middle">Assembleur</text>
+<text x="764" y="304" transform="rotate(0 764 304)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="normal" text-anchor="middle">Réception</text>
+<text x="914" y="304" transform="rotate(0 914 304)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="normal" text-anchor="middle">Journal</text>
+<polyline points="313,318 394,318" fill="none" stroke="black" stroke-width="4"/>
+<rect x="310" y="321" width="772" height="338" rx="2" fill="white" stroke="black" stroke-width="1.6"/>
+<rect x="326" y="338" width="105" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="378.5" y="361" transform="rotate(0 378.5 361)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Ouvrir...</text>
+<rect x="440" y="338" width="106" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="493.0" y="361" transform="rotate(0 493.0 361)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Exemple</text>
+<text x="563" y="362" transform="rotate(0 563 362)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="start">hello.bas</text>
+<rect x="924" y="338" width="140" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="994.0" y="361" transform="rotate(0 994.0 361)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Enregistrer...</text>
+<polyline points="326,393 326,420" fill="none" stroke="black" stroke-width="4"/>
+<text x="340" y="413" transform="rotate(0 340 413)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="normal" text-anchor="start">Saisir LOAD &quot;COM:&quot; sur le Sharp, puis envoyer.</text>
+<rect x="326" y="437" width="739" height="152" rx="0" fill="white" stroke="black" stroke-width="1.2"/>
+<text x="347" y="476" transform="rotate(0 347 476)" font-family="Courier" font-size="20" fill="black" font-weight="normal" text-anchor="start">10 PRINT &quot;POCKET LINK OK&quot;</text>
+<text x="347" y="504" transform="rotate(0 347 504)" font-family="Courier" font-size="20" fill="black" font-weight="normal" text-anchor="start">20 END</text>
+<text x="336" y="633" transform="rotate(0 336 633)" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="black" font-weight="normal" text-anchor="start">2 lignes    ·    36 octets</text>
+<rect x="934" y="611" width="128" height="34" rx="3" fill="black" stroke="black" stroke-width="1.5"/>
+<text x="998.0" y="634" transform="rotate(0 998.0 634)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Envoyer</text>
+<text x="310" y="703" transform="rotate(0 310 703)" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="black" font-weight="bold" text-anchor="start">Prêt</text>
+<rect x="801" y="688" width="153" height="12" rx="2" fill="white" stroke="black" stroke-width="1.4"/>
+<rect x="970" y="677" width="111" height="34" rx="3" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1025.5" y="700" transform="rotate(0 1025.5 700)" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="black" font-weight="bold" text-anchor="middle">Arrêter</text>
+<polyline points="36,235 66,235 90,292" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="36,235 66,235 90,292" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="90" cy="292" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="36" cy="235" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="36" y="243" transform="rotate(0 36 243)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">1</text>
+<polyline points="447,35 447,72 468,105" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="447,35 447,72 468,105" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="468" cy="105" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="447" cy="35" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="447" y="43" transform="rotate(0 447 43)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">2</text>
+<polyline points="763,35 763,70 786,105" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="763,35 763,70 786,105" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="786" cy="105" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="763" cy="35" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="763" y="43" transform="rotate(0 763 43)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">3</text>
+<polyline points="1037,35 1037,70 1015,105" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1037,35 1037,70 1015,105" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="1015" cy="105" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1037" cy="35" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1037" y="43" transform="rotate(0 1037 43)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">4</text>
+<polyline points="1149,149 1121,149 1097,186 1067,186" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1149,149 1121,149 1097,186 1067,186" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="1067" cy="186" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1149" cy="149" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1149" y="157" transform="rotate(0 1149 157)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">5</text>
+<polyline points="1149,277 1118,277 1084,298 966,298" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1149,277 1118,277 1084,298 966,298" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="966" cy="298" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1149" cy="277" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1149" y="285" transform="rotate(0 1149 285)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">6</text>
+<polyline points="36,377 70,377 93,385 361,385 384,373" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="36,377 70,377 93,385 361,385 384,373" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="384" cy="373" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="36" cy="377" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="36" y="385" transform="rotate(0 36 385)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">7</text>
+<polyline points="36,567 70,567 117,546 345,546" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="36,567 70,567 117,546 345,546" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="345" cy="546" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="36" cy="567" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="36" y="575" transform="rotate(0 36 575)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">8</text>
+<polyline points="1149,576 1118,576 1087,626 1063,626" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="1149,576 1118,576 1087,626 1063,626" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="1063" cy="626" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="1149" cy="576" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="1149" y="584" transform="rotate(0 1149 584)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">9</text>
+<polyline points="865,771 865,746 880,700" fill="none" stroke="white" stroke-width="6"/>
+<polyline points="865,771 865,746 880,700" fill="none" stroke="black" stroke-width="2.2"/>
+<circle cx="880" cy="700" r="4" fill="black" stroke="black" stroke-width="1"/>
+<circle cx="865" cy="771" r="21" fill="black" stroke="black" stroke-width="1"/>
+<text x="865" y="779" transform="rotate(0 865 779)" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="white" font-weight="bold" text-anchor="middle">10</text>
+</svg>
