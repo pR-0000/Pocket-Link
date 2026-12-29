@@ -6,6 +6,7 @@ from collections import deque
 
 import serial
 
+from sharp_link.i18n import msg
 from sharp_link.protocol import prepare
 from sharp_link.transport import Cancelled, Settings, SettingsError, TransferError, drain, monitor_cts, open_port, receive, send
 
@@ -128,23 +129,25 @@ class TransportTests(unittest.TestCase):
 
     def test_cts_can_resume_without_losing_bytes(self):
         port = FakePort(cts=False)
-        timer = threading.Timer(0.02, lambda: setattr(port, "cts", True))
-        timer.start()
-        try:
-            send(self.program, self.settings, self.cancel, self.notify, lambda _: port)
-        finally:
-            timer.join()
+        def resume(kind, value):
+            self.notify(kind, value)
+            if value == msg("cts_wait"):
+                port.cts = True
+
+        send(self.program, self.settings, self.cancel, resume, lambda _: port)
+        self.assertIn(("status", msg("cts_wait")), self.events)
         self.assertEqual(port.written, self.program.wire)
 
     def test_cancel_while_cts_blocked_closes_port(self):
         port = FakePort(cts=False)
-        timer = threading.Timer(0.02, self.cancel.set)
-        timer.start()
-        try:
-            with self.assertRaises(Cancelled):
-                send(self.program, self.settings, self.cancel, self.notify, lambda _: port)
-        finally:
-            timer.join()
+
+        def stop(kind, value):
+            self.notify(kind, value)
+            if value == msg("cts_wait"):
+                self.cancel.set()
+
+        with self.assertRaises(Cancelled):
+            send(self.program, self.settings, self.cancel, stop, lambda _: port)
         self.assertTrue(port.closed)
         self.assertFalse(port.written)
 

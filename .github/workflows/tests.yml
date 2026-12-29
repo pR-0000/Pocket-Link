@@ -44,5 +44,11 @@ jobs:
           PY
       - if: runner.os == 'Linux'
         run: xvfb-run -a python -X utf8 -m unittest discover -s tests -v
-      - if: runner.os != 'Linux'
+      - if: runner.os == 'macOS'
+        name: Run each test module with a fresh Tk interpreter
+        run: |
+          for test in tests/test_*.py; do
+            python -X utf8 -c 'import faulthandler, unittest; faulthandler.dump_traceback_later(50, exit=True); unittest.main(module=None)' discover -s tests -p "$(basename "$test")" -v
+          done
+      - if: runner.os == 'Windows'
         run: python -X utf8 -m unittest discover -s tests -v
