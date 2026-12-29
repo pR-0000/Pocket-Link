@@ -48,7 +48,7 @@ def ensure_runtime(launcher, language="fr"):
     if python.exists():
         try:
             result = subprocess.run([str(python), "-c",
-                "import sys, tkinter, serial, importlib.util; assert sys.version_info >= (3,10); assert serial.__version__ == '3.5'; assert sys.platform == 'win32' or importlib.util.find_spec('sounddevice')"],
+                "from sharp_link.bootstrap import runtime_ready; raise SystemExit(0 if runtime_ready() else 1)"], cwd=launcher.parent,
                 capture_output=True, timeout=15, **hidden_process_options())
             if result.returncode == 0:
                 launch_source(python, launcher, sys.argv[1:])
@@ -99,7 +99,7 @@ def ensure_runtime(launcher, language="fr"):
                     capture_output=True, text=True, errors="replace", timeout=300, **hidden_process_options())
                 events.put(("log", result.stdout + result.stderr))
                 if result.returncode:raise RuntimeError("Installation impossible / Setup failed. Vérifier Internet / Check your Internet connection.")
-                result = subprocess.run([str(python), "-c", "import sys, tkinter, serial, importlib.util; assert sys.version_info >= (3,10); assert serial.__version__ == '3.5'; assert sys.platform == 'win32' or importlib.util.find_spec('sounddevice')"],
+                result = subprocess.run([str(python), "-c", "from sharp_link.bootstrap import runtime_ready; raise SystemExit(0 if runtime_ready() else 1)"], cwd=launcher.parent,
                     capture_output=True, text=True, timeout=15, **hidden_process_options())
                 if result.returncode:raise RuntimeError(result.stderr)
                 from pocket.config import config_path, load_settings, save_settings

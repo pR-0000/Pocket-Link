@@ -11,15 +11,37 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y xvfb xauth libportaudio2
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth libportaudio2 pulseaudio pulseaudio-utils
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=pocketlink rate=48000
+          pactl set-default-sink pocketlink
+          pactl set-default-source pocketlink.monitor
       - run: python -m pip install -r requirements.txt
       - if: runner.os != 'Windows'
-        run: python -c "import sounddevice, threading; from pocket import cassette; cassette.build_native(threading.Event()); assert cassette.valid_tools()"
+        run: python -c "import threading; from pocket import cassette; cassette.build_native(threading.Event()); assert cassette.valid_tools()"
+      - if: runner.os == 'macOS'
+        run: python -c "import sounddevice; print(sounddevice.get_portaudio_version())"
+      - if: runner.os == 'Linux'
+        name: Record and play through virtual PulseAudio devices
+        run: |
+          python - <<'PY'
+          import tempfile, threading
+          from pathlib import Path
+          from pocket import audio
+          with tempfile.TemporaryDirectory() as d:
+              path = Path(d) / 'capture.wav'
+              stop = threading.Event()
+              audio.record(path, stop, lambda event, seconds: stop.set() if seconds >= 1 else None)
+              assert 1 <= audio.duration(path) < 1.1
+              audio.play(path, threading.Event(), lambda *args: None)
+          PY
       - if: runner.os == 'Linux'
         run: xvfb-run -a python -X utf8 -m unittest discover -s tests -v
       - if: runner.os != 'Linux'

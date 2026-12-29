@@ -51,7 +51,8 @@ def _sounddevice():
     # Keep serial transfers and offline conversions usable without PortAudio.
     try:
         import sounddevice
-    except (ImportError, OSError) as exc:
+    except Exception as exc:
+        # PortAudioError can be raised during import, before its class is available.
         raise AudioError(str(exc)) from exc
     return sounddevice
 
